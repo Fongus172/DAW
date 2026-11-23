@@ -1,0 +1,24 @@
+. CIC (eurocastalia) - empresa cántabra mas grande de IT (+400 empleados), están en el parque tecnologico
+. axpe - multinacional española que trabaja mucho con el gobierno de Cantabria, están en la albericia
+. incentro - muy importante el inglés. están en la S20 y en Peñacastillo
+. autodesp - es un poco mas tecnológicamente viejuna, su producto es para gestorías y administración. están en el parque tecnologico
+. Santander social media - empresa pequeñita, se dedican a hacer mucho web para cliente, pequeños desarrollos a medida, etc (PYME). están en la plaza de las cervezas
+. evenbytes - empresa muy guay, se parece al rollo incentro sin ser tanto, está en Bezana. muy importante lo social
+. soincon - empresa con producto para industria, tienen muchas cosas con IA para automatizar
+. lis data solutions - empresa de desarrollo, muy metidos en big data e IA
+. quiter - se dedica a hacer software propio para concesionarios de coches. está en el parque tecnologico
+. cenfarte - centro de farmacéuticas del norte de España. hacen sofrware para ellos mismos
+. world wide grid - consultora que hace proyectos de todo tipo. está en el parque tecnologico
+. acicatech - hace desarrollo de software y sistemas, está en Maliaño, por Bahia Real, cerca del Makro
+. data deduce - desarrollo con IA
+. ntt data - multinacional de desarrollo. buscan gente en remoto
+. siali - tiene vinculación con soincon, hacen cosas de desarrollo con IA para industria
+. viacore itt - consultora mediana, hacen productos de todo tipo
+. matflow - empresa de coches, venden limpiadores, recambios, han montado un laboratorio de I+D
+. ambar - hardware y ciberseguridad, pero interesados en desarrollo
+. cifra - hacen una aplicación móvil para educación
+
+cic, incentro, axpe
+
+
+soincon siali viacore
