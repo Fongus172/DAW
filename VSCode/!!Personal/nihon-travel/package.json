@@ -1,0 +1,9 @@
+{
+  "name": "nihon-no-tabi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portal de turismo de Japón, multilingüe y multipágina",
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=18" }
+}
