@@ -582,17 +582,3 @@ body {
     padding: 5px 10px;
     font-size: 0.85rem;
 }
-
-@media (max-width: 767.98px) {
-    .reservations-hero h1 {
-        font-size: 2rem;
-    }
-
-    .reservations-hero p {
-        font-size: 1rem;
-    }
-
-    .reservation-img {
-        min-height: 180px;
-    }
-}
