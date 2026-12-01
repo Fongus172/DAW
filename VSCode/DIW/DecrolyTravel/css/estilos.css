@@ -582,3 +582,142 @@ body {
     padding: 5px 10px;
     font-size: 0.85rem;
 }
+
+.contact-section {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.contact-hero {
+    min-height: 260px;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url("../img/banner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 35px;
+}
+
+.contact-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.contact-hero p {
+    font-size: 1.2rem;
+}
+
+.contact-data {
+    border: 1px solid #cbdce5;
+    border-radius: 10px;
+    padding: 18px 20px;
+}
+
+.contact-data h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.contact-map {
+    min-height: 190px;
+    border: 1px solid #cbdce5;
+    border-radius: 10px;
+    background-color: #edf1f4;
+    gap: 20px;
+    padding: 20px;
+}
+
+.contact-map-pin {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    background-color: var(--travel-coral);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    position: relative;
+}
+
+.contact-map-pin::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+    top: 10px;
+    left: 10px;
+}
+
+.contact-form-box {
+    border: 1px solid #cbdce5;
+    border-radius: 10px;
+    padding: 25px 30px;
+}
+
+.contact-form-box h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.contact-form-help {
+    color: #6a859b;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.contact-form-box .form-label {
+    color: #6a859b;
+    margin-bottom: 5px;
+}
+
+.contact-form-box .form-control,
+.contact-form-box .form-select {
+    min-height: 48px;
+    border-color: #cbdce5;
+    border-radius: 8px;
+}
+
+.contact-form-box textarea {
+    min-height: 150px;
+}
+
+.contact-send {
+    min-height: 55px;
+    font-size: 1.1rem;
+}
+
+.contact-status {
+    background-color: #e4f5f8;
+    color: #008f9c;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 767.98px) {
+    .contact-hero {
+        padding: 25px;
+        min-height: 220px;
+    }
+
+    .contact-hero h1 {
+        font-size: 2rem;
+    }
+
+    .contact-hero p {
+        font-size: 1rem;
+    }
+
+    .contact-form-box {
+        padding: 20px;
+    }
+
+    .contact-form-box h2 {
+        font-size: 1.6rem;
+    }
+}
