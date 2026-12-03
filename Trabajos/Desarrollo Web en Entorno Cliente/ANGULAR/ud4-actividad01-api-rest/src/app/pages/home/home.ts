@@ -1,9 +1,10 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { Users } from '../../services/users';
 import { IUser } from '../../interfaces/iuser.interface';
+import { UserCard } from '../../components/user-card/user-card';
 
 @Component({
-  imports: [],
+  imports: [UserCard],
   selector: 'app-home',
   styleUrl: './home.css',
   templateUrl: './home.html',
@@ -11,16 +12,19 @@ import { IUser } from '../../interfaces/iuser.interface';
 export class Home {
   private usersService = inject(Users);
 
-  arrUsers: IUser[];
-
-  constructor() {
-    this.arrUsers = [];
-  }
+  arrUsers = signal<IUser[]>([]);
+  paginaActual = signal(1);
+  totalPaginas = signal(1);
 
   ngOnInit(): void {
-    this.usersService.getAll().subscribe((response) => {
-      this.arrUsers = response.results;
-      console.log(this.arrUsers);
+    this.cargarPagina(1);
+  }
+
+  cargarPagina(pagina: number): void {
+    this.usersService.getAll(pagina).subscribe((response) => {
+      this.arrUsers.set(response.results);
+      this.paginaActual.set(response.page);
+      this.totalPaginas.set(response.total_pages);
     });
   }
 }

@@ -626,30 +626,14 @@ body {
     min-height: 190px;
     border: 1px solid #cbdce5;
     border-radius: 10px;
-    background-color: #edf1f4;
-    gap: 20px;
-    padding: 20px;
+    overflow: hidden;
+    display: flex;
 }
 
-.contact-map-pin {
-    width: 35px;
-    height: 35px;
-    flex-shrink: 0;
-    background-color: var(--travel-coral);
-    border-radius: 50% 50% 50% 0;
-    transform: rotate(-45deg);
-    position: relative;
-}
-
-.contact-map-pin::after {
-    content: "";
-    position: absolute;
-    width: 15px;
-    height: 15px;
-    background-color: white;
-    border-radius: 50%;
-    top: 10px;
-    left: 10px;
+.contact-map iframe {
+    width: 100%;
+    min-height: 190px;
+    border: 0;
 }
 
 .contact-form-box {
