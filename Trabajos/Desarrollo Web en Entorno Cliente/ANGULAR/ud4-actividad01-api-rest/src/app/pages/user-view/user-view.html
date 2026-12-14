@@ -1,1 +1,26 @@
-<p>user-view works!</p>
+<div class="container mt-5">
+  @if (miUsuario(); as usuario) {
+    <div class="row align-items-center">
+      <div class="col-12 col-md-5 text-center mb-4">
+        <img [src]="usuario.image" [alt]="usuario.first_name" class="rounded-circle w-75" />
+      </div>
+
+      <div class="col-12 col-md-7">
+        <h2>{{ usuario.first_name }}</h2>
+        <h3>{{ usuario.last_name }}</h3>
+        <hr />
+
+        <p><strong>ID:</strong> {{ usuario.id }}</p>
+        <p><strong>Nombre de usuario:</strong> {{ usuario.username }}</p>
+        <p><strong>Email:</strong> {{ usuario.email }}</p>
+
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <button class="btn btn-danger" (click)="deleteUser()">Eliminar</button>
+
+          <a class="btn btn-warning" [routerLink]="['/updateuser', usuario._id]">Actualizar</a>
+          <a class="btn btn-secondary" [routerLink]="['/home']">Volver al listado</a>
+        </div>
+      </div>
+    </div>
+  }
+</div>

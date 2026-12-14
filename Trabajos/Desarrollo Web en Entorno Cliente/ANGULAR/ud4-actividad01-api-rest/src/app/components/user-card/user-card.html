@@ -3,5 +3,11 @@
     <img [src]="miUsuario.image" [alt]="miUsuario.first_name" class="rounded-circle w-75 mb-3" />
 
     <h5 class="card-title">{{ miUsuario.first_name }} {{ miUsuario.last_name }}</h5>
+
+    <div class="d-flex justify-content-center gap-2 mt-3">
+      <a class="btn btn-primary btn-sm" [routerLink]="['/user', miUsuario._id]">Ver detalle</a>
+      <a class="btn btn-warning btn-sm" [routerLink]="['/updateuser', miUsuario._id]">Actualizar</a>
+      <button class="btn btn-danger btn-sm" (click)="deleteUser()">Borrar</button>
+    </div>
   </div>
 </div>

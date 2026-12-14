@@ -1,1 +1,77 @@
-<p>user-form works!</p>
+<div class="container mt-4">
+  <h2>{{ idUsuario() != null ? 'Actualizar usuario' : 'Nuevo usuario' }}</h2>
+
+  <hr />
+
+  <form [formGroup]="modelForm" (ngSubmit)="getDataForm()">
+    <div class="mb-3">
+      <label class="form-label">Nombre</label>
+
+      <input type="text" class="form-control" formControlName="first_name" />
+
+      @if (checkControl('first_name')) {
+        <p class="text-danger">El nombre es obligatorio</p>
+      }
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Apellidos</label>
+
+      <input type="text" class="form-control" formControlName="last_name" />
+
+      @if (checkControl('last_name')) {
+        <p class="text-danger">Los apellidos son obligatorios</p>
+      }
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Nombre de usuario</label>
+
+      <input type="text" class="form-control" formControlName="username" />
+
+      @if (checkControl('username')) {
+        <p class="text-danger">El nombre de usuario es obligatorio</p>
+      }
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+
+      <input type="text" class="form-control" formControlName="email" />
+
+      @if (checkControl('email')) {
+        <p class="text-danger">Introduce un email válido</p>
+      }
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">URL de imagen</label>
+
+      <input type="text" class="form-control" formControlName="image" />
+
+      @if (checkControl('image')) {
+        <p class="text-danger">Introduce una URL de imagen válida</p>
+      }
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">{{
+        idUsuario() != null ? 'Nueva contraseña (opcional)' : 'Contraseña'
+      }}</label>
+
+      <input type="text" class="form-control" formControlName="password" />
+
+      @if (checkControl('password')) {
+        <p class="text-danger">La contraseña es obligatoria</p>
+      }
+    </div>
+
+    <button
+      class="btn btn-success"
+      type="submit"
+      [disabled]="!modelForm.valid || !formularioListo()"
+    >
+      {{ idUsuario() != null ? 'Actualizar' : 'Guardar' }}
+    </button>
+  </form>
+</div>
