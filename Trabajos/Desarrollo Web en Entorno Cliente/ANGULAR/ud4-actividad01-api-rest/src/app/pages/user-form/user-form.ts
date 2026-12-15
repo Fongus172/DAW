@@ -74,24 +74,9 @@ export class UserForm {
   }
 
   getDataForm(): void {
-    if (this.modelForm.invalid) {
+    if (this.modelForm.invalid || !this.formularioListo()) {
       return;
     }
-
-    const user: IUser = this.modelForm.value as IUser;
-
-    this.usersService.createUser(user).subscribe({
-      next: (response) => {
-        if ('error' in response) {
-          alert(response.error);
-        } else {
-          alert('Usuario creado correctamente');
-        }
-      },
-      error: () => {
-        alert('No se ha podido crear el usuario');
-      },
-    });
   }
 
   checkControl(controlName: string): boolean {
