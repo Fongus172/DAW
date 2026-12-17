@@ -705,3 +705,208 @@ body {
         font-size: 1.6rem;
     }
 }
+
+/* ===== Página: Mi cuenta ===== */
+
+.account-hero {
+    min-height: 125px;
+    background: url("../img/banner.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.account-hero-content {
+    padding-top: 25px;
+    padding-bottom: 20px;
+}
+
+.account-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.account-hero p {
+    font-size: 1.2rem;
+}
+
+.account-section {
+    padding-top: 20px;
+    padding-bottom: 25px;
+}
+
+.account-state {
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 8px;
+    padding: 10px 24px;
+    margin-bottom: 14px;
+}
+
+.account-state-a {
+    background-color: var(--travel-navy);
+}
+
+.account-state-b {
+    background-color: var(--travel-teal);
+}
+
+.account-box {
+    border: 1px solid #cbdce5;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.account-box-title {
+    color: var(--travel-navy);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Estado A: formularios */
+.account-tab {
+    background-color: #edf1f4;
+    color: var(--travel-navy);
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.nav-pills .account-tab.active {
+    background-color: var(--travel-teal);
+    color: white;
+}
+
+.account-form .form-label {
+    color: #6a859b;
+    margin-bottom: 5px;
+}
+
+.account-form .form-control {
+    min-height: 48px;
+    border-color: #cbdce5;
+    border-radius: 8px;
+}
+
+.account-link {
+    color: #008f9c;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.account-link:hover {
+    color: var(--travel-navy);
+}
+
+.account-submit {
+    min-height: 55px;
+    font-size: 1.1rem;
+}
+
+.account-error {
+    color: #dc3545;
+    font-size: 0.85rem;
+}
+
+/* Estado B: usuario autenticado */
+.account-sidebar {
+    background-color: #f0f4f7;
+    border-radius: 10px;
+    padding: 18px 14px;
+}
+
+.account-avatar {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    border-radius: 50%;
+    background-color: #008f9c;
+}
+
+.account-greeting {
+    color: var(--travel-navy);
+    font-weight: 700;
+}
+
+.account-menu .nav-link {
+    color: var(--travel-navy);
+    padding: 12px 14px;
+    border-radius: 8px;
+}
+
+.account-menu .nav-link.active {
+    background-color: #e4f5f8;
+    color: #008f9c;
+}
+
+.account-booking {
+    border: 1px solid #cbdce5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.account-booking-img {
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.account-booking-title {
+    color: var(--travel-navy);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.account-booking-info {
+    color: #6a859b;
+}
+
+.account-booking-status {
+    color: #178954;
+    font-weight: 500;
+}
+
+.account-favorite {
+    border: 1px solid #cbdce5;
+    border-radius: 10px;
+    padding: 6px;
+}
+
+.account-favorite-img {
+    width: 100%;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.account-favorite-name {
+    color: var(--travel-navy);
+    font-weight: 700;
+    margin: 8px 0 2px;
+}
+
+.account-note {
+    color: #6a859b;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 767.98px) {
+    .account-hero h1 {
+        font-size: 2rem;
+    }
+
+    .account-hero p {
+        font-size: 1rem;
+    }
+
+    .account-box {
+        padding: 15px;
+    }
+}
