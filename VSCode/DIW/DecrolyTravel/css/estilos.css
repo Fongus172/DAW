@@ -706,7 +706,7 @@ body {
     }
 }
 
-/* ===== Página: Mi cuenta ===== */
+/* MI CUENTA*/
 
 .account-hero {
     min-height: 125px;
@@ -767,8 +767,8 @@ body {
     margin-bottom: 15px;
 }
 
-/* Estado A: formularios */
-.account-tab {
+
+.account-tab { /*estado a*/
     background-color: #edf1f4;
     color: var(--travel-navy);
     font-weight: 600;
@@ -812,7 +812,7 @@ body {
     font-size: 0.85rem;
 }
 
-/* Estado B: usuario autenticado */
+/*usuario autenticado*/
 .account-sidebar {
     background-color: #f0f4f7;
     border-radius: 10px;
